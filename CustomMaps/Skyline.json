@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "name": "Skyline",
+  "author": "Axlebolt",
+  "modes": [
+    "DeathMatch"
+  ],
+  "scene": "Assets/Levels/Events/BeholderGames26/BeholderGames26_TDM_FFA_Preview.unity",
+  "sourceSceneGuid": "42e708311f4424084954e5fe3067107e",
+  "soundBank": "SE26Maps",
+  "githubPublisher": "dhjsgfhidgfhj",
+  "repository": "dhjsgfhidgfhj/assets",
+  "releaseTag": "skyline-workshop-3.6-20260930",
+  "baseClientCommit": "aa4c1b288b952f560975051592961a25a627402d",
+  "sourceWorktreesIncludeUncommittedAuthoringAndPlatformOverlays": true,
+  "preview": {
+    "asset": "Skyline_Fullscreen.png",
+    "url": "https://github.com/dhjsgfhidgfhj/assets/releases/download/skyline-workshop-3.6-20260930/Skyline_Fullscreen.png",
+    "bytes": 361813,
+    "sha256": "bc9388dc0c2a531db792f1611526d300536a16e820c8ac7e9618895b619a8c1f"
+  },
+  "platforms": {
+    "android": {
+      "unity": "2022.3.62f2",
+      "target": "Android",
+      "sourceSceneSha256": "b2209089345195750e4012fed281ed8a7b9e9294a8d36eaf6c6b696bcb3a706a",
+      "originalDefinitionSha256": "c0de2078e14d19dfcd3d7df9c99caa464fdfac4bdf56528cd951d3d0b83035a5",
+      "workshopDefinitionSha256": "fa6359a6a49fb48073b85632564d0bad8598b7935abcc682958d17d098a987c5",
+      "bundles": {
+        "level": {
+          "asset": "skyline_android_level.bundle",
+          "url": "https://github.com/dhjsgfhidgfhj/assets/releases/download/skyline-workshop-3.6-20260930/skyline_android_level.bundle",
+          "bytes": 148950,
+          "sha256": "81c9f436691fa6372d08e6a7b4fac56b29935aaeedf8dc1e911e81b8e049ca7d",
+          "crc": 1049344452,
+          "externalDependencies": []
+        },
+        "scene": {
+          "asset": "skyline_android_scene.bundle",
+          "url": "https://github.com/dhjsgfhidgfhj/assets/releases/download/skyline-workshop-3.6-20260930/skyline_android_scene.bundle",
+          "bytes": 68847331,
+          "sha256": "cafacaad77c3a97d6a3096662f09e8878a032125584fb88f406e36714188c954",
+          "crc": 453940927,
+          "externalDependencies": []
+        }
+      }
+    },
+    "pc": {
+      "unity": "2022.3.62f2",
+      "target": "StandaloneWindows64",
+      "sourceSceneSha256": "b2209089345195750e4012fed281ed8a7b9e9294a8d36eaf6c6b696bcb3a706a",
+      "originalDefinitionSha256": "91b97aeeeefe3bd4ea8833d4bdeb10684c38cb36e679bb0fb54e4a69434fbb14",
+      "workshopDefinitionSha256": "0af5c6360c737f887a65ba4bec5395c6163a90c721e703ac57cd06837c149d0f",
+      "bundles": {
+        "level": {
+          "asset": "skyline_pc_level.bundle",
+          "url": "https://github.com/dhjsgfhidgfhj/assets/releases/download/skyline-workshop-3.6-20260930/skyline_pc_level.bundle",
+          "bytes": 195327,
+          "sha256": "2b9a394231ef1d7a017ddbb8c715403c946282954120451c20479fc25d66d89d",
+          "crc": 1782684705,
+          "externalDependencies": []
+        },
+        "scene": {
+          "asset": "skyline_pc_scene.bundle",
+          "url": "https://github.com/dhjsgfhidgfhj/assets/releases/download/skyline-workshop-3.6-20260930/skyline_pc_scene.bundle",
+          "bytes": 107951937,
+          "sha256": "e1b2de6503008755e844b530e6f65cc6da60d9ce583a1122bef6183da8e7011d",
+          "crc": 632083191,
+          "externalDependencies": []
+        }
+      }
+    },
+    "ios": {
+      "unity": "2021.3.45f1",
+      "target": "iOS",
+      "sourceSceneSha256": "22293d7c64f2033b8ad8c4bd3b0f4ebbaa3f0c0e557a0ab38f2fa8c3a4296884",
+      "originalDefinitionSha256": "91b97aeeeefe3bd4ea8833d4bdeb10684c38cb36e679bb0fb54e4a69434fbb14",
+      "workshopDefinitionSha256": "0af5c6360c737f887a65ba4bec5395c6163a90c721e703ac57cd06837c149d0f",
+      "bundles": {
+        "level": {
+          "asset": "skyline_ios_level.bundle",
+          "url": "https://github.com/dhjsgfhidgfhj/assets/releases/download/skyline-workshop-3.6-20260930/skyline_ios_level.bundle",
+          "bytes": 225807,
+          "sha256": "f7f3106b8aaf948d001bc401cf249f918d479f600afee2ef2b40e9be9077d5f7",
+          "crc": 606882220,
+          "externalDependencies": []
+        },
+        "scene": {
+          "asset": "skyline_ios_scene.bundle",
+          "url": "https://github.com/dhjsgfhidgfhj/assets/releases/download/skyline-workshop-3.6-20260930/skyline_ios_scene.bundle",
+          "bytes": 113345875,
+          "sha256": "5b6a8f0b8747ad3853760a52b79704dae82889c539fec42133c0e6d787631c31",
+          "crc": 4021766680,
+          "externalDependencies": []
+        }
+      }
+    }
+  },
+  "validation": "Platform-target AssetBundle builds; native CustomMapManager definition/scene validation; no external bundle dependencies; original scene and definition hashes preserved. Device gameplay has not been exercised."
+}
